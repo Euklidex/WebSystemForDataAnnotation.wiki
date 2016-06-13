@@ -16,7 +16,7 @@ dokumentácia:
 ###Javascript
 Matúš Hromádka
 dokumentácia: 
-[xml](https://github.com/Euklidex/WebSystemForDataAnnotation/blob/master/project_documentationhromadka_doc.xml)
+[xml](https://github.com/Euklidex/WebSystemForDataAnnotation/blob/master/project_documentation/hromadka_doc.xml)
 [pdf] (https://github.com/Euklidex/WebSystemForDataAnnotation/blob/master/project_documentation/hromadka_doc.pdf)
 
 ###Testovacie dáta & dokumentácia 
