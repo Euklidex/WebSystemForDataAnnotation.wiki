@@ -2,6 +2,7 @@
 Project is in progress and wiki documentation will be done in a few days. Just keep refreshing!  
 To see our goal, visit: [[project description|Project Description]]  
 To learn more, see: [[documentation|Documentation]]
+
 If you are interested in our team members, here are some information: [[team|Team]]
 
 
