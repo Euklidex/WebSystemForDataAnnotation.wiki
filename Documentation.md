@@ -15,12 +15,14 @@ dokumentácia:
 
 ###Javascript
 Matúš Hromádka
+
 dokumentácia: 
 [xml](https://github.com/Euklidex/WebSystemForDataAnnotation/blob/master/project_documentation/hromadka_doc.xml)
 [pdf] (https://github.com/Euklidex/WebSystemForDataAnnotation/blob/master/project_documentation/hromadka_doc.pdf)
 
 ###Testovacie dáta & dokumentácia 
 Zuzana Schwarzová
+
 dokumentácia: 
 [xml](https://github.com/Euklidex/WebSystemForDataAnnotation/blob/master/project_documentation/schwarzova_doc.xml)
 [pdf] (https://github.com/Euklidex/WebSystemForDataAnnotation/blob/master/project_documentation/schwarzova_doc.pdf)
@@ -28,6 +30,7 @@ dokumentácia:
 
 ###Gitpages & prezentace
 Bc. Lucie Pospíšilová
+
 dokumentácia: 
 [xml](https://github.com/Euklidex/WebSystemForDataAnnotation/blob/master/project_documentation/pospisilova_doc.xml)
 [pdf] (https://github.com/Euklidex/WebSystemForDataAnnotation/blob/master/project_documentation/pospisilova_doc.pdf)
