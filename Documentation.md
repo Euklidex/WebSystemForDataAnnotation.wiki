@@ -9,13 +9,25 @@ ___
 ##Rozdelenie práce
 ###Python
 Jozef Rózsa
-dokumentácia: [xml](https://github.com/Euklidex/WebSystemForDataAnnotation/blob/master/project_documentation/rozsa_doc.xml)
+dokumentácia: 
+[xml](https://github.com/Euklidex/WebSystemForDataAnnotation/blob/master/project_documentation/rozsa_doc.xml)
+[pdf] (https://github.com/Euklidex/WebSystemForDataAnnotation/blob/master/project_documentation/rozsa_doc.pdf)
 
 ###Javascript
 Matúš Hromádka
+dokumentácia: 
+[xml](https://github.com/Euklidex/WebSystemForDataAnnotation/blob/master/project_documentationhromadka_doc.xml)
+[pdf] (https://github.com/Euklidex/WebSystemForDataAnnotation/blob/master/project_documentation/hromadka_doc.pdf)
 
 ###Testovacie dáta & dokumentácia 
 Zuzana Schwarzová
+dokumentácia: 
+[xml](https://github.com/Euklidex/WebSystemForDataAnnotation/blob/master/project_documentation/schwarzova_doc.xml)
+[pdf] (https://github.com/Euklidex/WebSystemForDataAnnotation/blob/master/project_documentation/schwarzova_doc.pdf)
+
 
 ###Gitpages & prezentace
 Bc. Lucie Pospíšilová
+dokumentácia: 
+[xml](https://github.com/Euklidex/WebSystemForDataAnnotation/blob/master/project_documentation/pospisilova_doc.xml)
+[pdf] (https://github.com/Euklidex/WebSystemForDataAnnotation/blob/master/project_documentation/pospisilova_doc.pdf)
