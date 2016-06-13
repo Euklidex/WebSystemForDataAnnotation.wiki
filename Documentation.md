@@ -9,6 +9,7 @@ ___
 ##Rozdelenie práce
 ###Python
 Jozef Rózsa
+
 dokumentácia: 
 [xml](https://github.com/Euklidex/WebSystemForDataAnnotation/blob/master/project_documentation/rozsa_doc.xml)
 [pdf] (https://github.com/Euklidex/WebSystemForDataAnnotation/blob/master/project_documentation/rozsa_doc.pdf)
