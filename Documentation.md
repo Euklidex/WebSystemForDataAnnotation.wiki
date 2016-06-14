@@ -35,3 +35,7 @@ Bc. Lucie Brychtová
 dokumentácia: 
 [xml](https://github.com/Euklidex/WebSystemForDataAnnotation/blob/master/project_documentation/pospisilova_doc.xml)
 [pdf] (https://github.com/Euklidex/WebSystemForDataAnnotation/blob/master/project_documentation/pospisilova_doc.pdf)
+
+____
+##Bližšie oboznámenie s programom
+
