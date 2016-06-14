@@ -40,7 +40,16 @@ ____
 ##Bližšie oboznámenie s programom
 
 Prvým krokom je nahrávanie súboru. Tlačidlom "Browse" prehľadáme počítač a vyberieme požadovaný textový súbor. Tlačidlom "Upload" potom súbor rozdelíme na balíky po 100 slovách.
-![look] (https://github.com/Euklidex/WebSystemForDataAnnotation/blob/master/Screenshots/upload.png)
-Pri kliknutí na "Stats" si môžeme zobraziť alebo uložiť súbor s doteraz označkovanými balíkmi rozdelenými podľa kategórií.
-![look] (https://github.com/Euklidex/WebSystemForDataAnnotation/blob/master/Screenshots/output.png)
+![upload] (https://github.com/Euklidex/WebSystemForDataAnnotation/blob/master/Screenshots/upload.png)
+Pri kliknutí na "Stats" si môžeme zobraziť alebo uložiť XML súbor s doteraz označkovanými balíkmi rozdelenými podľa kategórií.
+![ouotput] (https://github.com/Euklidex/WebSystemForDataAnnotation/blob/master/Screenshots/output.png)
+Nasleduje prihlasovanie užívateľa do aplikácie.
+![login] (https://github.com/Euklidex/WebSystemForDataAnnotation/blob/master/Screenshots/login.png)
+Keď sme prihlásený za užívateľa, vidíme balíky, ktoré nám boli priradené na označkovanie.
+![listofblocks] (https://github.com/Euklidex/WebSystemForDataAnnotation/blob/master/Screenshots/listofblocks.png)
+Samotná anotácia vyzerá takto.
+![markup](https://github.com/Euklidex/WebSystemForDataAnnotation/blob/master/Screenshots/markup.png)
+Po úspešnej anotácii balíka sa nám ukáže nápis "Completed", značiaci konec značkovania.
+![completed](https://github.com/Euklidex/WebSystemForDataAnnotation/blob/master/Screenshots/completed.png)
+A môžeme sa pustiť do ďalšieho balíka.
 
