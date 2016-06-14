@@ -30,7 +30,7 @@ dokumentácia:
 
 
 ###Gitpages & prezentace
-Bc. Lucie Pospíšilová
+Bc. Lucie Brychtová
 
 dokumentácia: 
 [xml](https://github.com/Euklidex/WebSystemForDataAnnotation/blob/master/project_documentation/pospisilova_doc.xml)
