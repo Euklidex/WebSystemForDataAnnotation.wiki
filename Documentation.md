@@ -39,6 +39,8 @@ dokumentácia:
 ____
 ##Bližšie oboznámenie s programom
 
-Prvým krokom je nahrávanie súboru. Tlačítkom "Browse" prehľadáme počítač a vyberieme požadovaný textový súbor. Tlačítkom "Upload" potom súbor rozdelíme na balíky po 100 slovách.
+Prvým krokom je nahrávanie súboru. Tlačidlom "Browse" prehľadáme počítač a vyberieme požadovaný textový súbor. Tlačidlom "Upload" potom súbor rozdelíme na balíky po 100 slovách.
 ![look] (https://github.com/Euklidex/WebSystemForDataAnnotation/blob/master/Screenshots/upload.png)
+Pri kliknutí na "Stats" si môžeme zobraziť alebo uložiť súbor s doteraz označkovanými balíkmi rozdelenými podľa kategórií.
+![look] (https://github.com/Euklidex/WebSystemForDataAnnotation/blob/master/Screenshots/output.png)
 
